@@ -38,7 +38,7 @@ spec:
       serviceAccountName: backend-sa
       containers:
         - name: backend
-          image: 105588835975.dkr.ecr.us-east-2.amazonaws.com/sample-app-jk/backend:latest
+          image: 105588835975.dkr.ecr.us-east-2.amazonaws.com/sample-app-jk/backend:f7b0e3c9e6b1d96b2428beaea5ecdaf8992f7747
           ports:
             - containerPort: 8080
           env:
